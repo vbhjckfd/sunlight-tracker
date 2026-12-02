@@ -1,3 +1,4 @@
+// Sun azimuth/altitude for a place and time, via SunCalc.
 import * as SunCalc from "suncalc";
 
 export interface SunPosition {
